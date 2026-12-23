@@ -136,24 +136,6 @@ p:last-child {
   max-width: 50em;
 }
 
-.job-market {
-  margin-top: 26px;
-  padding-left: 14px;
-  border-left: 2px solid var(--color-accent);
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.job-market-links {
-  display: inline-block;
-  white-space: nowrap;
-}
-
-.job-market a {
-  white-space: nowrap;
-  margin-left: 6px;
-}
-
 .section-nav {
   display: flex;
   flex-wrap: wrap;
