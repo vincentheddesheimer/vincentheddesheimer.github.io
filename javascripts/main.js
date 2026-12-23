@@ -36,7 +36,6 @@ document.addEventListener('DOMContentLoaded', function () {
   panels.forEach(function (panel) {
     panel.setAttribute('role', 'tabpanel');
     panel.setAttribute('aria-labelledby', 'tab-' + panel.id);
-    panel.tabIndex = 0;
   });
 
   function restoreFromLocation() {
